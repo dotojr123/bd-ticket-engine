@@ -81,7 +81,7 @@
     "pg": "^8.22.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
-    "react-hook-form": "^7.82.0",
+    "react-hook-form": "^7.83.0",
     "tailwind-merge": "^3.6.0"
   },
   "peerDependenciesMeta": {
@@ -119,7 +119,7 @@
     "pg-mem": "^3.0.14",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
-    "react-hook-form": "^7.82.0",
+    "react-hook-form": "^7.83.0",
     "supertest": "^7.2.2",
     "tailwind-merge": "^3.6.0",
     "ts-jest": "^29.4.11",
